@@ -1,2 +1,2 @@
-![](https://github.com/saramgc/FlexLamp/blob/master/flowchart2.pdf)
 
+![](https://github.com/saramgc/FlexLamp/blob/master/flowchart2.png)
