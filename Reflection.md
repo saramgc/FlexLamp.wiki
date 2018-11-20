@@ -1,1 +1,1 @@
-t
+During this project we have further our knowledge about the relation of different sensors and programming. We have learned to use more types of sensors that can be applied 
